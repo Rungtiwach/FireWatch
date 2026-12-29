@@ -79,6 +79,7 @@
 | 9 | Configuration History | ประวัติการแก้ไขการตั้งค่า |
 
 **รวม 9 หน้าจอ**
+
 **รวมทั้งหมด 26 หน้าจอ (ไม่นับหน้า Login / Register / Forgot Password)**
 
 ### 4. Authentication (ระบบยืนยันตัวตน)
