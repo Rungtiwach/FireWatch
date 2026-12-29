@@ -249,7 +249,7 @@
 
 **ER-Diagram:**
 
-![FireWatch ER-Diagram](Documents/Diagrams/ER-Diagram.png)
+![FireWatch ER-Diagram](ER-Diagram.png)
 
 ---
 
